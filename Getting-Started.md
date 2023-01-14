@@ -11,7 +11,7 @@ Use the `PRINT` command to print a string to the console.
 To run your code use `./bluc -d helloworld.bluc`
 
 ## Hello there!
-Make a new file called `hellothere.bluc` open it and ad
+Make a new file called `hellothere.bluc` open it and add
 ```
 PRINT Hello, please enter your name
 INPUT name
