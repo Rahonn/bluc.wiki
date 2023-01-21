@@ -71,6 +71,8 @@ DELAY 5
 ```
 This code will delay the execution of your code for 5 seconds.
 
+You can use a var as a input just put a `$` at the start.
+
 ## Comments
 Add `#` to the start of any line to make it a comment
 
