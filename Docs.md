@@ -195,6 +195,42 @@ To end a loop use
 ENDLOOP
 ```
 
+## String Concat
+
+Use to concat to strings.
+```
+CONCAT [outputvar] |[str1]|[str2]|
+```
+
+Replace `[outputvar]` with the name of the output var to store the result in to.
+
+Replace `[str1]` with the text to concat `[str2]` you can use `\n` in this for a new line and put a `$` if you are putting a var in it.
+
+Replace `[str2]` with the text to concat `[str1]` you can use `\n` in this for a new line and put a `$` if you are putting a var in it.
+
+## Files
+Used to read and write files.
+
+### Read files
+Used to read files.
+```
+READFILE [fileoutputvar] [path]
+```
+
+Replace `[fileoutputvar]` with the name of a var to store the output into.
+
+Replace `[path]` with the path to the file.
+
+### Write files
+Used to write files.
+```
+WRITEFILE [newfiledatavar] [path]
+```
+
+Replace `[newfiledatavar]` with the name of a var that will be overwritten in the file.
+
+Replace `[path]` with the path to the file.
+
 # Shell Command Options
 ## Interpret
 Use it to run your code EG:
