@@ -18,6 +18,7 @@ PRINTVAR myvar
 Use the `PRINTVAR` command by `PRINTVAR [varname]` replace `[varname]` with the name of the var you want to print the value of.
 
 ## Set Command
+**All vars are global in BLUC!**
 The `SET [varname] = [value]` is used to set or change the value of a var.
 If the var you are trying to change is not set it will make a new one wit the name and value of the options
 ```
