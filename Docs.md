@@ -231,6 +231,14 @@ Replace `[newfiledatavar]` with the name of a var that will be overwritten in th
 
 Replace `[path]` with the path to the file.
 
+## Time Get
+Used to get the current system time in seconds
+```
+TIME GET [outputvarname]
+```
+
+Replace `[outputvarname]` with the name of the var to store the current system time into.
+
 # Shell Command Options
 ## Interpret
 Use it to run your code EG:
