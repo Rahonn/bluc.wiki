@@ -283,3 +283,21 @@ To get the current version of bluc
 ```
 ./bluc --version
 ```
+
+## Compile
+To compile your code
+```
+./bluc -c main.bluc build.cbluc
+```
+
+## Run compiled code
+To run your compiled code
+```
+./bluc -rc build.cbluc
+```
+
+## Debug compiled code
+To debug your compiled code
+```
+./bluc -drc build.cbluc
+```
